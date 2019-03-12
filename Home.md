@@ -8,7 +8,7 @@
 ## Developer team:
 ### Team 8
 |       name       |            role           |
-|:----------------:|:-------------------------:|
+|----------------|-------------------------|
 | Trương Sĩ Thi Vũ | Developer + Scrum Master  |
 |    Tạ Đức Anh    | Developer                 |
 |  Phạm Phan Bách  | Developer                 |
