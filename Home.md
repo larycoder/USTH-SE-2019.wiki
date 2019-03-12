@@ -5,7 +5,8 @@
 - Basically, the user will see a series of simple to difficult calculations and their answers.
 - The users then will have to decide if the answers are true or false. 
 
-## Team 8
+## Developer team:
+### Team 8
 |       name       |            role           |
 |:----------------:|:-------------------------:|
 | Trương Sĩ Thi Vũ | Developer + Scrum Master  |
