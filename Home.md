@@ -1,4 +1,4 @@
-# Welcome to the USTH-SE-2019 wiki!
+# Welcome to the project Quick Math wiki!
 
 ## Project: Quick Math
 - Our project is based on the mobile game Freaking Math, we will build it on the web surface. 
