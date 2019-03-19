@@ -10,7 +10,7 @@
 |       name       |            role           |
 |----------------|-------------------------|
 | Trương Sĩ Thi Vũ | Developer + Scrum Master  |
-|    Tạ Đức Anh    | Developer                 |
+|    Tạ Đức Anh    | Developer + Tester        |
 |  Phạm Phan Bách  | Developer                 |
 | Lê Như Chu Hiệp  | Developer + Product Owner |
 
